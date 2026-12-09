@@ -1,6 +1,6 @@
 
 <h1>
-  I'm Sam &nbsp;<img src="./hi.gif" width="55" align="absmiddle" />
+  I'm Sam &nbsp;<img src="./hi.gif" width="60" align="absmiddle" />
 </h1>
 
 My GitHub is a mix of university projects, experiments, and resources from my studies. I’m especially interested in computer vision, and making software useful and understandable.
