@@ -1,8 +1,8 @@
 <img align="right" src="./hi.gif" width="120" />
 # I'm Sam
-
-My GitHub is a mix of university projects, experiments, and resources from my studies. I’m especially interested in computer vision, and making software useful and understandable.
 <br clear="both"/>
+My GitHub is a mix of university projects, experiments, and resources from my studies. I’m especially interested in computer vision, and making software useful and understandable.
+
 ## About me
 
 I’m a full-time Computer Science and Engineering student at the **University of Bologna**. I enjoy team working, building useful tools, and exploring any subject I find worthwhile. I like learning through projects and documenting what I discover along the way.
