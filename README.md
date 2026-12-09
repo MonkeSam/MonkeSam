@@ -1,4 +1,4 @@
-#I'm Sam          ![hi](./hi.gif) 
+#I'm Sam ![hi](./hi.gif) 
 My GitHub is a mix of university projects, experiments, and resources from my studies. I’m especially interested in computer vision, and making software useful and understandable.
 
 ## About me
