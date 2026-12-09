@@ -1,7 +1,7 @@
 
 <h1>
   I'm Sam
-  <img src="./hi.gif" width="45" />
+  <img src="./hi.gif" width="60" />
 </h1>
 
 My GitHub is a mix of university projects, experiments, and resources from my studies. I’m especially interested in computer vision, and making software useful and understandable.
