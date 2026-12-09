@@ -1,4 +1,4 @@
-# I'm Sam ![hi](https://tenor.com/view/hi-gif-8603883821297017539)
+# I'm Sam ![hi]([https://tenor.com/view/hi-gif-8603883821297017539](https://media1.tenor.com/m/d2ciwAkjosMAAAAC/hi.gif))
 
 My GitHub is a mix of university projects, experiments, and resources from my studies. I’m especially interested in computer vision, and making software useful and understandable.
 
