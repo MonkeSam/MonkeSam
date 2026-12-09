@@ -1,5 +1,5 @@
 
-<img align="left" src="./hi.gif" width="120" />
+<img align="left" src="./hi.gif" width="90" />
 
 # I'm Sam
 
